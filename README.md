@@ -6,7 +6,7 @@ Accept **USDT** on TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20) and o
 
 [**Install from WordPress.org**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [**Try the live demo**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_pricing)
 
-[Moving from DePay? Read the migration guide](docs/migrating-from-depay.md) · [Watch the 26-second API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[Moving from DePay? Read the migration guide](docs/migrating-from-depay.md) · [Download the 26-second API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 The demo shop sells small digital samples using **real funds**. Browsing is free; submitting a payment is a real transaction.
 
