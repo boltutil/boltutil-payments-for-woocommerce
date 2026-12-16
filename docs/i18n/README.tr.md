@@ -26,14 +26,18 @@ Demo ücretsiz gezilebilir; küçük satın alımlar gerçek para kullanır. Wor
 
 GitHub ZIP dosyası İngilizce ve on bir çeviri içerir. WordPress.org sürümü seçilen WordPress dilinin yayımlanmış dil paketlerini kullanır; satıcının kendi metinleri otomatik çevrilmez.
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**Örnek sipariş. Para göndermeyin.**
 
-## WooCommerce v0.6.3
+| Ayarlar | Token ve ağ |
+|:---:|:---:|
+| [![Ayarlar](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![Token ve ağ](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| Cüzdanla ödeme | Manuel transfer |
+|:---:|:---:|
+| [![Cüzdanla ödeme](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![Manuel transfer](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| Onaylanıyor | Ödeme onaylandı |
+|:---:|:---:|
+| [![Onaylanıyor](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Ödeme onaylandı](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

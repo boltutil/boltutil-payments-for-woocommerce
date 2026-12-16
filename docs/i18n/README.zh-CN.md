@@ -1,4 +1,4 @@
-# BoltUtil — 在 WooCommerce 接收 USDT 和 USDC
+# BoltUtil — WooCommerce USDT 收款插件与 USDC 支付网关
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
@@ -26,14 +26,20 @@ WordPress 决定插件界面语言，商户自行填写的结账名称不会自�
 
 GitHub 安装 ZIP 包含英文及十一种翻译；WordPress.org 版使用语言包，实际可用翻译取决于已发布语言包与所选 WordPress 语言。商户自行填写的结账文案不会自动翻译。
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+[从 DePay 迁移到 BoltUtil（英文）](../migrating-from-depay.md)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+## WooCommerce · USDT (ERC20)
 
-## 经典结账与手机账单
+**模拟订单，请勿付款。**
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| 插件配置 | 币种与网络 |
+|:---:|:---:|
+| [![插件配置](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![币种与网络](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
+| 钱包支付 | 手动转账 |
+|:---:|:---:|
+| [![钱包支付](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![手动转账](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-截图日期：2026-11-19。来自本地真实 WordPress、WooCommerce 11.1.0 和插件 v0.6.3，使用模拟订单及商户渠道，没有连接生产支付接口或进行链上付款。商店主题决定卡片外部的页面布局。
+| 确认中 | 支付完成 |
+|:---:|:---:|
+| [![确认中](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![支付完成](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

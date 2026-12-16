@@ -71,12 +71,12 @@ Use https://github.com/boltutil/boltutil-payments-for-woocommerce/issues for plu
 
 == Screenshots ==
 
-1. Version 0.6.3 running in local WooCommerce: invoice payment with USDT and six enabled networks. Synthetic order; no real funds.
-2. The same invoice with USDC and five networks, including native USDC on Base.
-3. Merchant setup guide in WooCommerce. No credential inputs or customer data are shown.
-4. Checkout Blocks using the unified BoltUtil payment card with USDC selected.
-5. Classic checkout with USDC and Base selected; native WooCommerce billing and order review remain available.
-6. Mobile invoice payment at 375px, using the same card, original icons and asset switch.
+1. Configure BoltUtil in WooCommerce. Check the store currency, receiving wallets, webhook URL and gateway settings.
+2. Choose a token and network for a 10.00 USD demo order. This example uses USDT on Ethereum (ERC20).
+3. Pay with a supported wallet. Review the recipient and the exact amount of 10.001 USDT before approving.
+4. Transfer manually by scanning or copying the receiving address. The demo QR code and address cannot receive funds.
+5. Transfer detected. Wait for network confirmations without sending another payment.
+6. Payment confirmed. The customer can return to the store while WooCommerce verifies the payment status.
 
 == Changelog ==
 

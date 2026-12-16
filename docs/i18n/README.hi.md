@@ -26,14 +26,18 @@ v0.6.3 का इंस्टॉल करने योग्य ZIP डाउ�
 
 GitHub ZIP में अंग्रेज़ी और ग्यारह अनुवाद शामिल हैं। WordPress.org संस्करण चुनी गई WordPress भाषा के प्रकाशित भाषा पैक उपयोग करता है; व्यापारी के अपने लिखे पाठ का स्वतः अनुवाद नहीं होता।
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**यह डेमो ऑर्डर है। पैसे न भेजें।**
 
-## WooCommerce v0.6.3
+| सेटिंग्स | टोकन और नेटवर्क |
+|:---:|:---:|
+| [![सेटिंग्स](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![टोकन और नेटवर्क](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| वॉलेट से भुगतान | मैन्युअल ट्रांसफ़र |
+|:---:|:---:|
+| [![वॉलेट से भुगतान](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![मैन्युअल ट्रांसफ़र](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| पुष्टि जारी है | भुगतान की पुष्टि हुई |
+|:---:|:---:|
+| [![पुष्टि जारी है](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![भुगतान की पुष्टि हुई](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

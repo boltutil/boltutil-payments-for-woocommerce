@@ -1,18 +1,12 @@
-# BoltUtil Payments for WooCommerce
+# BoltUtil for WooCommerce — USDT & USDC Payment Gateway
 
 [English](README.md) · [简体中文](docs/i18n/README.zh-CN.md) · [Español](docs/i18n/README.es.md) · [Português](docs/i18n/README.pt-BR.md) · [Русский](docs/i18n/README.ru.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [العربية](docs/i18n/README.ar.md) · [Français](docs/i18n/README.fr.md) · [हिन्दी](docs/i18n/README.hi.md)
 
-![BoltUtil — USDT and USDC payments for WooCommerce](wordpress-org-assets/banner-1544x500.png)
-
-**Accept USDT and USDC in your USD WooCommerce store.**
-
-BoltUtil Payments for WooCommerce connects USD-denominated WooCommerce stores to BoltUtil Hosted Checkout. A BoltUtil merchant account is required.
-
-Customers choose a stablecoin and an available network in WooCommerce, then continue to BoltUtil Hosted Checkout. On supported devices and networks, a connected wallet fills in the receiving address and exact amount; the customer reviews and confirms the transaction. Manual transfer remains available. Funds go directly to the merchant’s configured receiving wallet.
-
-**Plugin v0.6.3** integrates with BoltUtil’s multi-asset Hosted Checkout. The plugin version and BoltUtil service version are separate.
+Accept **USDT** on TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20) and other supported networks, or **USDC** on eligible networks. Payments go directly to your wallet. Requires a USD store and a BoltUtil merchant account.
 
 [**Install from WordPress.org**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [**Try the live demo**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_pricing)
+
+[Moving from DePay? Read the migration guide](docs/migrating-from-depay.md) · [Watch the 26-second API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 The demo shop sells small digital samples using **real funds**. Browsing is free; submitting a payment is a real transaction.
 
@@ -28,26 +22,23 @@ The demo shop sells small digital samples using **real funds**. Browsing is free
 
 ## See the checkout
 
-The v0.6.3 payment cards share BoltUtil Hosted Checkout's layout, typography, controls and original network/token artwork.
+Choose USDT on Ethereum for a **10.00 USD** invoice. This order calls for **10.001 USDT**. Use the exact amount shown at checkout. Once the transfer is detected, wait for confirmation without paying again.
 
-![WooCommerce order-payment page: USDT and six enabled networks](wordpress-org-assets/screenshot-1.jpg)
+**Simulated order. Do not send funds.**
 
-![WooCommerce order-payment page: USDC and five enabled networks](wordpress-org-assets/screenshot-2.jpg)
+| Gateway settings | Token and network |
+|:---:|:---:|
+| [![Gateway settings](wordpress-org-assets/screenshot-1.jpg)](wordpress-org-assets/screenshot-1.jpg) | [![Token and network](wordpress-org-assets/screenshot-2.jpg)](wordpress-org-assets/screenshot-2.jpg) |
 
-Captured **2026-11-19** from a local WordPress installation running WooCommerce 11.1.0 and the v0.6.3 plugin. All products, invoices and merchant capabilities are synthetic; no production payment request or blockchain transfer was made. Store themes control the surrounding page. [Screenshot details](wordpress-org-assets/README.md).
+| Wallet payment | Manual transfer |
+|:---:|:---:|
+| [![Wallet payment](wordpress-org-assets/screenshot-3.jpg)](wordpress-org-assets/screenshot-3.jpg) | [![Manual transfer](wordpress-org-assets/screenshot-4.jpg)](wordpress-org-assets/screenshot-4.jpg) |
 
-<details>
-<summary>Setup, Checkout Blocks, classic checkout and mobile invoice</summary>
+| Confirming | Payment confirmed |
+|:---:|:---:|
+| [![Confirming](wordpress-org-assets/screenshot-5.jpg)](wordpress-org-assets/screenshot-5.jpg) | [![Payment confirmed](wordpress-org-assets/screenshot-6.jpg)](wordpress-org-assets/screenshot-6.jpg) |
 
-![Merchant setup guide without credential fields](wordpress-org-assets/screenshot-3.jpg)
-
-![WooCommerce Checkout Blocks with USDC selected](wordpress-org-assets/screenshot-4.jpg)
-
-![Classic checkout preserving the selected USDC Base route](wordpress-org-assets/screenshot-5.jpg)
-
-![Mobile invoice using the same BoltUtil payment-card standard](wordpress-org-assets/screenshot-6.jpg)
-
-</details>
+[How these screenshots were captured](wordpress-org-assets/README.md)
 
 Native WooCommerce billing, terms, order permissions and payment verification are preserved. When another payment method is available, customers retain WooCommerce's payment-method selection.
 

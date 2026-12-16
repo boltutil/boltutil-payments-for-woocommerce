@@ -26,14 +26,18 @@ v0.6.3 のインストール用 ZIP を WordPress のプラグインアップロ
 
 GitHub ZIP は英語と 11 言語の翻訳を同梱します。WordPress.org 版は選択された WordPress 言語の公開済み言語パックを使用します。加盟店が記入した文言は自動翻訳されません。
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**デモ注文です。送金しないでください。**
 
-## WooCommerce v0.6.3
+| 初期設定 | 通貨とネットワーク |
+|:---:|:---:|
+| [![初期設定](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![通貨とネットワーク](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| ウォレット決済 | 手動送金 |
+|:---:|:---:|
+| [![ウォレット決済](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![手動送金](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| 確認中 | 決済完了 |
+|:---:|:---:|
+| [![確認中](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![決済完了](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

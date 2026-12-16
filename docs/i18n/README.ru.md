@@ -26,14 +26,18 @@
 
 ZIP с GitHub содержит английский язык и одиннадцать переводов. Версия WordPress.org использует опубликованные языковые пакеты для выбранного языка WordPress; тексты продавца автоматически не переводятся.
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**Демонстрационный заказ. Не отправляйте средства.**
 
-## WooCommerce v0.6.3
+| Настройки | Токен и сеть |
+|:---:|:---:|
+| [![Настройки](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![Токен и сеть](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| Оплата кошельком | Ручной перевод |
+|:---:|:---:|
+| [![Оплата кошельком](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![Ручной перевод](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| Подтверждение | Платёж подтверждён |
+|:---:|:---:|
+| [![Подтверждение](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Платёж подтверждён](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

@@ -26,14 +26,18 @@ Xem demo miễn phí; mua sản phẩm nhỏ sử dụng tiền thật. Đã đ�
 
 ZIP trên GitHub gồm tiếng Anh và mười một bản dịch. Bản WordPress.org dùng gói ngôn ngữ đã phát hành theo ngôn ngữ WordPress được chọn; nội dung người bán tự viết không tự động được dịch.
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**Đơn hàng mô phỏng. Không gửi tiền.**
 
-## WooCommerce v0.6.3
+| Cấu hình | Token và mạng |
+|:---:|:---:|
+| [![Cấu hình](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![Token và mạng](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| Thanh toán bằng ví | Chuyển thủ công |
+|:---:|:---:|
+| [![Thanh toán bằng ví](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![Chuyển thủ công](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| Đang xác nhận | Đã xác nhận |
+|:---:|:---:|
+| [![Đang xác nhận](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Đã xác nhận](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |

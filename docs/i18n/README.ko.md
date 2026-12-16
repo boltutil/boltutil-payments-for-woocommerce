@@ -26,14 +26,18 @@ v0.6.3 설치 ZIP을 내려받아 WordPress 플러그인 업로드 화면에서 
 
 GitHub ZIP에는 영어와 11개 번역이 포함됩니다. WordPress.org 버전은 선택한 WordPress 언어의 게시된 언어 팩을 사용하며 판매자가 작성한 문구는 자동 번역되지 않습니다.
 
-![USDC checkout preview](../../wordpress-org-assets/screenshot-2.jpg)
+## WooCommerce · USDT (ERC20)
 
-[WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+**모의 주문입니다. 송금하지 마세요.**
 
-## WooCommerce v0.6.3
+| 결제 설정 | 코인 및 네트워크 |
+|:---:|:---:|
+| [![결제 설정](../../wordpress-org-assets/screenshot-1.jpg)](../../wordpress-org-assets/screenshot-1.jpg) | [![코인 및 네트워크](../../wordpress-org-assets/screenshot-2.jpg)](../../wordpress-org-assets/screenshot-2.jpg) |
 
-![Classic Checkout — USDC / Base](../../wordpress-org-assets/screenshot-5.jpg)
+| 지갑 결제 | 수동 송금 |
+|:---:|:---:|
+| [![지갑 결제](../../wordpress-org-assets/screenshot-3.jpg)](../../wordpress-org-assets/screenshot-3.jpg) | [![수동 송금](../../wordpress-org-assets/screenshot-4.jpg)](../../wordpress-org-assets/screenshot-4.jpg) |
 
-![Mobile invoice — USDC](../../wordpress-org-assets/screenshot-6.jpg)
-
-Screenshots: 2026-11-19, local WordPress + WooCommerce 11.1.0 + plugin v0.6.3. Synthetic orders and merchant capabilities; no production payment or blockchain transfer. Store themes control the surrounding layout.
+| 확인 중 | 결제 완료 |
+|:---:|:---:|
+| [![확인 중](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![결제 완료](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
