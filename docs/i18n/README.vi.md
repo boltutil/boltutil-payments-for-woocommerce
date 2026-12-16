@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![Cửa hàng demo](../../.github/demo/vi.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_website)
+
+Xem miễn phí. Khi thanh toán, bạn sẽ dùng tiền thật.
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 Plugin **v0.6.3** kết nối WooCommerce với BoltUtil Hosted Checkout. Khách chọn đồng tiền và mạng rồi trả đúng số tiền hiển thị. Trên thiết bị và mạng được hỗ trợ, ví kết nối tự điền địa chỉ và số tiền để khách kiểm tra, xác nhận. Chuyển khoản thủ công vẫn có sẵn. Tiền đi thẳng vào ví nhận của người bán.
@@ -19,8 +25,6 @@ Tải ZIP cài đặt v0.6.3 và tải lên trang plugin WordPress. Đặt tiề
 WordPress quyết định ngôn ngữ giao diện. Nhãn do người bán tự viết không được dịch tự động. Có hạn mức miễn phí mỗi ngày; gói đăng ký không giới hạn số đơn mỗi ngày. Xem quyền lợi và phí hiện hành trên website. Trả đúng số tiền ở checkout; phí mạng được tính riêng. Quay lại cửa hàng không chứng minh đã trả tiền: plugin kiểm tra chữ ký và trạng thái trước khi hoàn tất đơn.
 
 Xem demo miễn phí; mua sản phẩm nhỏ sử dụng tiền thật. Đã được phát hành trên thư mục plugin WordPress.org.
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ ZIP trên GitHub gồm tiếng Anh và mười một bản dịch. Bản WordPre
 | Đang xác nhận | Đã xác nhận |
 |:---:|:---:|
 | [![Đang xác nhận](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Đã xác nhận](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**Khám phá cách thanh toán bằng USDT và USDC tại cửa hàng demo ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=vi_website) · Xem miễn phí. Khi thanh toán, bạn sẽ dùng tiền thật.

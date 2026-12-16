@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![デモストアを見る](../../.github/demo/ja.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_website)
+
+閲覧は無料です。決済には実際の資金が使われます。
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 プラグイン **v0.6.3** は WooCommerce と BoltUtil Hosted Checkout を連携します。購入者は通貨とネットワークを選び、表示された正確な金額を支払います。対応する端末・ネットワークでは、接続したウォレットに送金先と金額が入力され、内容を確認して承認できます。手動送金も利用できます。資金は加盟店の受取ウォレットに直接届きます。
@@ -19,8 +25,6 @@ v0.6.3 のインストール用 ZIP を WordPress のプラグインアップロ
 表示言語は WordPress のロケールに従います。加盟店が入力した独自の文言は自動翻訳されません。毎日の無料枠があり、サブスクリプションでは1日あたりの注文数制限がありません。最新の条件・料金は公式サイトをご確認ください。決済画面の正確な金額を支払い、ネットワーク手数料は別途負担します。店舗へのリダイレクトだけでは支払済みにならず、署名と決済状態を検証します。
 
 デモの閲覧は無料ですが、少額の購入には実際の資金を使用します。 WordPress.org のプラグインディレクトリで公開済みです。
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ GitHub ZIP は英語と 11 言語の翻訳を同梱します。WordPress.org 版
 | 確認中 | 決済完了 |
 |:---:|:---:|
 | [![確認中](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![決済完了](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**デモストアで USDT と USDC の決済画面を見る ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_website) · 閲覧は無料です。決済には実際の資金が使われます。

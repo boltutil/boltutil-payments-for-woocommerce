@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![डेमो स्टोर](../../.github/demo/hi.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_website)
+
+स्टोर देखना मुफ़्त है। भुगतान में असली पैसे लगते हैं।
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 प्लगइन **v0.6.3** WooCommerce को BoltUtil Hosted Checkout से जोड़ता है। ग्राहक टोकन और नेटवर्क चुनकर दिखाई गई सटीक राशि का भुगतान करता है। समर्थित डिवाइस और नेटवर्क पर जुड़ा हुआ वॉलेट पता और राशि भर देता है; ग्राहक जाँचकर लेनदेन की पुष्टि करता है। मैन्युअल ट्रांसफ़र भी उपलब्ध है। धन सीधे व्यापारी के निर्धारित वॉलेट में पहुँचता है।
@@ -19,8 +25,6 @@ v0.6.3 का इंस्टॉल करने योग्य ZIP डाउ�
 इंटरफ़ेस की भाषा WordPress तय करता है। व्यापारी के अपने लिखे लेबल का स्वचालित अनुवाद नहीं होता। रोज़ाना मुफ़्त कोटा मिलता है और सब्सक्रिप्शन में दैनिक ऑर्डर सीमा नहीं है; मौजूदा सुविधाएँ और शुल्क वेबसाइट पर देखें। Checkout की सटीक राशि भेजें; नेटवर्क शुल्क अलग हैं। स्टोर पर वापस आने से भुगतान पूरा नहीं माना जाता: प्लगइन हस्ताक्षर और भुगतान की स्थिति जाँचता है।
 
 डेमो देखना मुफ़्त है, लेकिन छोटी खरीद में असली धन का उपयोग होता है। प्लगइन WordPress.org प्लगइन डायरेक्टरी में प्रकाशित है।
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ GitHub ZIP में अंग्रेज़ी और ग्यारह अ�
 | पुष्टि जारी है | भुगतान की पुष्टि हुई |
 |:---:|:---:|
 | [![पुष्टि जारी है](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![भुगतान की पुष्टि हुई](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**डेमो स्टोर में USDT और USDC से भुगतान की प्रक्रिया देखें ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=hi_website) · स्टोर देखना मुफ़्त है। भुगतान में असली पैसे लगते हैं।

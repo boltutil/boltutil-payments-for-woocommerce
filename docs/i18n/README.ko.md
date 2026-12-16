@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![데모 스토어](../../.github/demo/ko.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_website)
+
+둘러보기는 무료입니다. 결제 시 실제 자금이 사용됩니다.
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 플러그인 **v0.6.3**은 WooCommerce를 BoltUtil Hosted Checkout에 연결합니다. 구매자는 코인과 네트워크를 선택하고 표시된 정확한 금액을 결제합니다. 지원되는 기기와 네트워크에서는 연결된 지갑에 주소와 금액이 자동 입력되며, 내용을 확인한 뒤 승인합니다. 수동 송금도 가능합니다. 자금은 판매자가 설정한 수신 지갑으로 직접 전달됩니다.
@@ -19,8 +25,6 @@ v0.6.3 설치 ZIP을 내려받아 WordPress 플러그인 업로드 화면에서 
 플러그인 언어는 WordPress 로케일을 따릅니다. 판매자가 직접 입력한 문구는 자동 번역되지 않습니다. 매일 무료 할당량이 제공되며 구독에는 일일 주문 수 제한이 없습니다. 최신 혜택과 비용은 공식 사이트를 확인하세요. 결제 화면의 정확한 금액을 송금해야 하며 네트워크 수수료는 별도입니다. 상점으로 돌아온 것만으로 결제가 완료되지 않으며 서명과 결제 상태를 검증합니다.
 
 데모 탐색은 무료지만 소액 구매에는 실제 자금이 사용됩니다. WordPress.org 플러그인 디렉터리에 게시되었습니다.
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ GitHub ZIP에는 영어와 11개 번역이 포함됩니다. WordPress.org 버전
 | 확인 중 | 결제 완료 |
 |:---:|:---:|
 | [![확인 중](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![결제 완료](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**데모 스토어에서 USDT 및 USDC 결제 화면 보기 ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ko_website) · 둘러보기는 무료입니다. 결제 시 실제 자금이 사용됩니다.

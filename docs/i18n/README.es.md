@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![Tienda de demostración](../../.github/demo/es.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_website)
+
+Explorar la tienda es gratis. Los pagos usan fondos reales.
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 El plugin **v0.6.3** conecta WooCommerce con BoltUtil Hosted Checkout. El cliente elige una moneda y una red, y paga el importe exacto mostrado. En dispositivos y redes compatibles, una cartera conectada completa la dirección y el importe para revisarlos y confirmar. También se puede hacer una transferencia manual. Los fondos llegan a la cartera configurada por el comerciante.
@@ -19,8 +25,6 @@ Descarga el ZIP instalable de v0.6.3 y súbelo desde Plugins de WordPress. Confi
 WordPress selecciona el idioma de la interfaz. Las etiquetas escritas por el comerciante no se traducen automáticamente. Hay una cuota gratuita diaria y los planes de suscripción no tienen límite diario de pedidos; consulta las condiciones actuales en BoltUtil. Paga el importe exacto del checkout; las comisiones de red son independientes. Volver a la tienda no confirma el pago: el plugin verifica la firma y el estado antes de completar el pedido.
 
 La demo puede explorarse gratis; las compras pequeñas usan fondos reales. Disponible en el directorio de plugins de WordPress.org.
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ El ZIP de GitHub incluye inglés y once traducciones. La edición de WordPress.o
 | Confirmando | Pago confirmado |
 |:---:|:---:|
 | [![Confirmando](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Pago confirmado](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**Prueba el pago con USDT y USDC en la tienda de demostración ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_website) · Explorar la tienda es gratis. Los pagos usan fondos reales.

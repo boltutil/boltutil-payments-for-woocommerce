@@ -4,11 +4,13 @@
 
 Accept **USDT** on TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20) and other supported networks, or **USDC** on eligible networks. Payments go directly to your wallet. Requires a USD store and a BoltUtil merchant account.
 
-[**Install from WordPress.org**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [**Try the live demo**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_pricing)
+[![Live Demo Store](.github/demo/en.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website)
+
+Browsing is free. Payments use real funds.
+
+[**Install from WordPress.org**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_pricing)
 
 [Moving from DePay? Read the migration guide](docs/migrating-from-depay.md) · [Download the 26-second API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
-
-The demo shop sells small digital samples using **real funds**. Browsing is free; submitting a payment is a real transaction.
 
 ## Why BoltUtil
 
@@ -37,6 +39,8 @@ Choose USDT on Ethereum for a **10.00 USD** invoice. This order calls for **10.0
 | Confirming | Payment confirmed |
 |:---:|:---:|
 | [![Confirming](wordpress-org-assets/screenshot-5.jpg)](wordpress-org-assets/screenshot-5.jpg) | [![Payment confirmed](wordpress-org-assets/screenshot-6.jpg)](wordpress-org-assets/screenshot-6.jpg) |
+
+[**Explore USDT and USDC checkout in the demo store ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website) · Browsing is free. Payments use real funds.
 
 [How these screenshots were captured](wordpress-org-assets/README.md)
 

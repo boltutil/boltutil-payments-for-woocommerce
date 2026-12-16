@@ -2,6 +2,12 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[![Демомагазин](../../.github/demo/ru.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_website)
+
+Просмотр бесплатный. Для оплаты используются реальные средства.
+
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_pricing)
+
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
 Плагин **v0.6.3** подключает WooCommerce к BoltUtil Hosted Checkout. Покупатель выбирает токен и сеть и оплачивает точную сумму. На поддерживаемых устройствах и сетях подключённый кошелёк заполняет адрес и сумму: покупатель проверяет их и подтверждает перевод. Доступен и ручной перевод. Средства поступают в кошелёк продавца.
@@ -19,8 +25,6 @@
 Язык интерфейса задаёт WordPress. Собственные тексты продавца автоматически не переводятся. Есть ежедневная бесплатная квота; подписки не ограничивают число заказов в день. Актуальные условия и стоимость указаны на сайте. Переводите точную сумму из checkout; комиссии сети оплачиваются отдельно. Возврат в магазин не подтверждает оплату: плагин проверяет подпись и статус платежа.
 
 Просмотр демо бесплатен, покупки используют реальные средства. Опубликован в каталоге плагинов WordPress.org.
-
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Live demo](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_website) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_pricing)
 
 [Full setup and payment contract](../../README.md#configure-in-five-steps) · [Language guide](../I18N.md) · [Security](../../SECURITY.md)
 
@@ -41,3 +45,5 @@ ZIP с GitHub содержит английский язык и одиннадц
 | Подтверждение | Платёж подтверждён |
 |:---:|:---:|
 | [![Подтверждение](../../wordpress-org-assets/screenshot-5.jpg)](../../wordpress-org-assets/screenshot-5.jpg) | [![Платёж подтверждён](../../wordpress-org-assets/screenshot-6.jpg)](../../wordpress-org-assets/screenshot-6.jpg) |
+
+[**Попробуйте оформление заказа в USDT и USDC в демомагазине ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_website) · Просмотр бесплатный. Для оплаты используются реальные средства.
