@@ -2,6 +2,8 @@
 
 [English](../../README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[**Participe da comunidade de desenvolvedores BoltUtil no Telegram**](https://t.me/boltutil_developers)
+
 [![Loja de demonstração](../../.github/demo/pt-BR.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=pt-BR_website)
 
 A navegação é gratuita. Os pagamentos usam fundos reais.

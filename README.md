@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](docs/i18n/README.zh-CN.md) · [Español](docs/i18n/README.es.md) · [Português](docs/i18n/README.pt-BR.md) · [Русский](docs/i18n/README.ru.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [العربية](docs/i18n/README.ar.md) · [Français](docs/i18n/README.fr.md) · [हिन्दी](docs/i18n/README.hi.md)
 
+[**Join the BoltUtil Developers community on Telegram**](https://t.me/boltutil_developers)
+
 Accept **USDT** on TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20) and other supported networks, or **USDC** on eligible networks. Payments go directly to your wallet. Requires a USD store and a BoltUtil merchant account.
 
 [![Live Demo Store](.github/demo/en.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_website)
