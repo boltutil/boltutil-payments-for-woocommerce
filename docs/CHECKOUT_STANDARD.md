@@ -40,4 +40,4 @@ Do not edit the scoped CSS export or substitute similar network logos. Adjust th
 
 ## Release provenance
 
-Version 0.6.3 is the unified checkout release. The publisher confirmed public redistribution permission for the original images on 2026-11-19. The development record in ASSET_PERMISSIONS.json pins that confirmation to the exact file hashes. Source synchronisation still checks every image; a changed image requires a fresh rights record. The installable package contains a concise asset licence notice; detailed source records remain in this repository.
+The current stable 1.0.0 release retains the unified checkout standard established during development. The publisher confirmed public redistribution permission for the original images on 2026-11-19. The development record in ASSET_PERMISSIONS.json pins that confirmation to the exact file hashes. Source synchronisation still checks every image; a changed image requires a fresh rights record. The installable package contains a concise asset licence notice; detailed source records remain in this repository.

@@ -62,7 +62,6 @@ def banner(chinese: bool = False) -> Image.Image:
     mask = bolt_mask(165)
     canvas.paste("white", (138, 168), mask)
     draw.text((405, 143), "BoltUtil", font=font(87, bold=True), fill="#ffffff")
-    draw.text((1300, 96), "v0.6.1", font=font(29), fill="#b5bce2")
     subtitle = "USDT / USDC 稳定币收款 · WooCommerce" if chinese else "USDT / USDC payments for WooCommerce"
     detail = "六条链 · 钱包快捷支付或手动转账" if chinese else "6 networks · Wallet confirmation or manual transfer"
     draw.text((407, 248), subtitle, font=font(38, chinese=chinese), fill="#d8e3f6")
