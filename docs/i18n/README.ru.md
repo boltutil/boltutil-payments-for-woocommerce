@@ -8,17 +8,17 @@
 
 Просмотр бесплатный. Для оплаты используются реальные средства.
 
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_pricing)
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v1.0.0) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ru_pricing)
 
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
-Плагин **v0.6.3** подключает WooCommerce к BoltUtil Hosted Checkout. Покупатель выбирает токен и сеть и оплачивает точную сумму. На поддерживаемых устройствах и сетях подключённый кошелёк заполняет адрес и сумму: покупатель проверяет их и подтверждает перевод. Доступен и ручной перевод. Средства поступают в кошелёк продавца.
+Плагин **v1.0.0** подключает WooCommerce к BoltUtil Hosted Checkout. Покупатель выбирает токен и сеть и оплачивает точную сумму. На поддерживаемых устройствах и сетях подключённый кошелёк заполняет адрес и сумму: покупатель проверяет их и подтверждает перевод. Доступен и ручной перевод. Средства поступают в кошелёк продавца.
 
 Шесть сетей: TRON, Ethereum, BNB Smart Chain, Polygon, Solana и Base. USDT доступен в шести сетях, USDC — в пяти: всего одиннадцать сочетаний. TRON поддерживает только USDT. В Base используется Bridged USDT, а USDC в BNB — Binance-Peg USDC. Маршрут должен быть включён в сервисе, кошельках продавца и настройках плагина.
 
 ## Установка и настройка
 
-Скачайте установочный ZIP v0.6.3 и загрузите через раздел плагинов WordPress. Валюта магазина — USD. В одном аккаунте продавца BoltUtil создайте LIVE API Key, настройте кошельки и активный Webhook, затем сохраните данные и сети в плагине. Обновление сохраняет заказы и ключи; USDC включается отдельно.
+Скачайте установочный ZIP v1.0.0 и загрузите через раздел плагинов WordPress. Валюта магазина — USD. В одном аккаунте продавца BoltUtil создайте LIVE API Key, настройте кошельки и активный Webhook, затем сохраните данные и сети в плагине. Обновление сохраняет заказы и ключи; USDC включается отдельно.
 
 **WordPress 7.0+ · PHP 7.4+ · WooCommerce 11.1+ · HTTPS · USD**
 

@@ -1,4 +1,4 @@
-# BoltUtil for WooCommerce — USDT & USDC Payment Gateway
+# BoltUtil USDT & USDC Payments for WooCommerce
 
 [English](README.md) · [简体中文](docs/i18n/README.zh-CN.md) · [Español](docs/i18n/README.es.md) · [Português](docs/i18n/README.pt-BR.md) · [Русский](docs/i18n/README.ru.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [العربية](docs/i18n/README.ar.md) · [Français](docs/i18n/README.fr.md) · [हिन्दी](docs/i18n/README.hi.md)
 
@@ -15,6 +15,8 @@ Browsing is free. Payments use real funds.
 [Moving from DePay? Read the migration guide](docs/migrating-from-depay.md) · [Download the 26-second API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 ## Why BoltUtil
+
+- **Independent route controls:** choose each of six USDT and five USDC networks with grouped, accessible switches. Existing selections persist after upgrading.
 
 - **Consistent checkout:** matching BoltUtil invoice, Classic Checkout and Checkout Blocks cards, with USDT/USDC tabs and explicit network selection. Changing the asset clears the previous network choice.
 - **Wallet confirmation or manual transfer:** payment methods are provided by BoltUtil Hosted Checkout. Quick-payment availability depends on the token, network, device and installed wallet.
@@ -59,11 +61,11 @@ Native WooCommerce billing, terms, order permissions and payment verification ar
 | Solana | USDT | Native USDC |
 | Base | **Bridged USDT** | **Native USDC** |
 
-Availability requires an enabled BoltUtil service route, the merchant’s active receiving wallet and the plugin’s allowed-token/network settings. Upgrades retain USDT-only defaults until the merchant enables USDC. The invoice identifies the exact token variant; another token with a similar name is not interchangeable.
+Availability requires an enabled BoltUtil service route, the merchant’s active receiving wallet and the plugin’s individual USDT/USDC route switches. Upgrades preserve previously enabled combinations; new installations default to USDT only. The invoice identifies the exact token variant; another token with a similar name is not interchangeable.
 
 ## Install the plugin
 
-1. **WordPress.org:** open **Plugins → Add New**, search for **BoltUtil Payments for WooCommerce**, then install and activate it. **Or use a GitHub release:** download [`boltutil-payments-for-woocommerce-0.6.3.zip`](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/download/v0.6.3/boltutil-payments-for-woocommerce-0.6.3.zip), optionally verify `SHA256SUMS.txt`, then use **Plugins → Add New → Upload Plugin**. GitHub's automatic source archives are not the install package.
+1. **WordPress.org:** open **Plugins → Add New**, search for **BoltUtil USDT & USDC Payments for WooCommerce**, then install and activate it. **Or use a GitHub release:** download [`boltutil-payments-for-woocommerce-1.0.0.zip`](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/download/v1.0.0/boltutil-payments-for-woocommerce-1.0.0.zip), optionally verify `SHA256SUMS.txt`, then use **Plugins → Add New → Upload Plugin**. GitHub's automatic source archives are not the install package.
 2. Follow the five configuration steps below. Update the existing plugin in place; do not activate an older duplicate BoltUtil gateway folder.
 
 **Requirements:** WordPress **7.0+**, PHP **7.4+**, WooCommerce **11.1+**, HTTPS and a WooCommerce store currency of **USD**. The plugin header declares WooCommerce 11.1 as its tested version. Classic Checkout, Checkout Blocks and HPOS are supported. Earlier WooCommerce versions are outside the declared support window.
@@ -75,7 +77,7 @@ BoltUtil is an external service. You need a LIVE `bt_live_` API key, a matching 
 1. Set **WooCommerce → Settings → General → Currency** to **USD**.
 2. Create a LIVE key in [BoltUtil API Keys](https://boltutil.com/dashboard/api-keys?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_api-keys). Add and enable a receiving **address** for every intended network in [BoltUtil Wallets](https://boltutil.com/dashboard/wallets?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_wallets).
 3. Open **WooCommerce → Settings → Payments → BoltUtil Payments** and copy the store-specific Webhook URL. Add it in [BoltUtil Webhooks](https://boltutil.com/dashboard/webhooks?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=en_webhooks) for the same merchant account as the API key; save its Webhook secret.
-4. Enter the LIVE API key and Webhook secret, choose allowed stablecoins and networks, enable the gateway, and save. Saved credentials are masked. Blank credential fields on a later save preserve their stored values.
+4. Enter the LIVE API key and Webhook secret, enable individual routes in separate USDT and USDC groups, enable the gateway, and save. Saved credentials are masked. Blank credential fields on a later save preserve their stored values.
 5. Check an unpaid test order and Hosted Checkout amount/address/expiry. Complete a small real payment → callback → paid order → download or fulfillment acceptance test before normal live sales.
 
 The plugin calls only `https://api.boltutil.com` for its payment API. Wallets and blockchain monitoring remain in BoltUtil.
@@ -95,7 +97,7 @@ Event deduplication, matching payment/order/token/network/amount, signature fres
 
 ## Release and compatibility
 
-The repository contains v0.6.3. GitHub Releases provides the installable ZIP; the [WordPress.org directory](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) provides its own language-pack edition. Check the directory version before installing. The public demo is maintained separately and is not proof that a particular plugin version is deployed.
+The repository contains v1.0.0. GitHub Releases provides the installable ZIP; the [WordPress.org directory](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) provides its own language-pack edition. Check the directory version before installing. The public demo is maintained separately and is not proof that a particular plugin version is deployed.
 
 - Classic Checkout and WooCommerce Checkout Blocks.
 - WooCommerce High-Performance Order Storage (HPOS).

@@ -51,12 +51,20 @@ check_view( 11 === substr_count( $html, 'name="boltutil_route"' ), 'All eleven r
 check_view( false === strpos( $html, 'checked=' ), 'No network is preselected' );
 check_view( false === strpos( $html, '<script>' ) && false !== strpos( $html, '100&lt;script&gt;' ), 'Order reference is escaped' );
 check_view( false !== strpos( $html, '>12.50</strong>' ) && false !== strpos( $html, 'class="checkout-header"' ), 'Shared header and exact amount are rendered' );
+check_view( false !== strpos( $html, 'class="checkout-title">Pay your invoice</h2>' ), 'Dedicated invoice retains its payment heading' );
 check_view( false !== strpos( $html, 'chains/tron.png' ) && false !== strpos( $html, 'chains/solana.png' ), 'Original site asset filenames are used' );
 check_view( false !== strpos( $html, 'Binance-Peg USDC' ) && false !== strpos( $html, 'Bridged USDT' ), 'Asset variants remain explicit' );
 check_view( false === strpos( $html, 'name="amount"' ), 'Displayed balance is never a client-controlled payment amount' );
 check_view( '9999999999999.12' === BoltUtil_WC_Checkout::amount( '9999999999999.120000' ), 'Large display amounts retain decimal precision' );
 check_view( '' === BoltUtil_WC_Checkout::amount( '-1' ) && '' === BoltUtil_WC_Checkout::amount( '1e2' ), 'Malformed display amounts fail closed' );
 check_view( '' === BoltUtil_WC_Checkout::merchant_description( $gateway ), 'Default merchant description does not duplicate standard copy' );
+$gateway->title = 'USDT / USDC · BoltUtil';
+$cart_context = array( 'amount' => '10.00', 'currency' => 'USD', 'reference' => '', 'invoice' => false );
+ob_start();
+BoltUtil_WC_Checkout::render( $gateway, $routes, $cart_context );
+$cart_html = ob_get_clean();
+check_view( false !== strpos( $cart_html, 'class="checkout-header checkout-header--brand-only"' ), 'Cart checkout displays only the brand in the header' );
+check_view( false === strpos( $cart_html, $gateway->checkout_title() ) && false === strpos( $cart_html, 'Stablecoin invoice payments' ), 'Cart card leaves the merchant title in the native payment label and omits invoice copy' );
 class Fixture_Gateway extends BoltUtil_WC_Gateway { public function available_routes() { return $GLOBALS['routes']; } }
 $GLOBALS['routes'] = $routes;
 $gateway = ( new ReflectionClass( 'Fixture_Gateway' ) )->newInstanceWithoutConstructor();

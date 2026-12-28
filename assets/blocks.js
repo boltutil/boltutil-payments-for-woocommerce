@@ -37,7 +37,7 @@
 
         return el( 'div', { className: 'boltutil-payment-panel boltutil-checkout-standard' },
             el( 'section', { className: 'checkout-card' },
-                el( 'header', { className: 'checkout-header' }, el( Brand ), el( 'p', { className: 'checkout-promo' }, copy.intro || '' ), el( 'h2', { className: 'checkout-title' }, decode( settings.title || 'Pay with BoltUtil' ) ) ),
+                el( 'header', { className: 'checkout-header checkout-header--brand-only' }, el( Brand ) ),
                 el( 'div', { className: 'checkout-body' },
                     amount ? el( 'div', { className: 'checkout-amount' }, el( 'p', null, copy.balance || 'Amount to pay' ), el( 'div', { className: 'checkout-amount-value', dir: 'ltr' }, el( 'strong', null, amount ), el( 'span', null, currency.code || 'USD' ) ) ) : null,
                     settings.description ? el( 'p', { className: 'boltutil-merchant-description' }, decode( settings.description ) ) : null,
@@ -60,7 +60,7 @@
 
     window.wc.wcBlocksRegistry.registerPaymentMethod( {
         name: 'boltutil_usdt', paymentMethodId: 'boltutil_usdt',
-        label: el( 'span', { className: 'boltutil-payment-label' }, el( 'img', { src: settings.icon || '', alt: '', 'aria-hidden': true } ), decode( settings.title || 'Pay with BoltUtil' ) ),
+        label: el( 'span', { className: 'boltutil-payment-label' }, el( 'img', { src: settings.icon || '', alt: '', 'aria-hidden': true } ), el( 'span', null, decode( settings.title || 'Pay with BoltUtil' ) ) ),
         content: el( Content ), edit: el( Content ), canMakePayment: () => codes.length > 0,
         ariaLabel: decode( settings.title || 'Pay with BoltUtil' ), supports: { features: settings.supports || [ 'products' ] },
     } );

@@ -8,17 +8,17 @@
 
 免费浏览，实际付款会使用真实资金。
 
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=zh-CN_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=zh-CN_pricing)
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v1.0.0) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=zh-CN_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=zh-CN_pricing)
 
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500-zh_CN.png)
 
-插件 **v0.6.3** 将 WooCommerce 接入 BoltUtil 收银台，并统一账单付款页、经典结账与 Checkout Blocks 的卡片、字体、按钮和图标。顾客先选币种，再选可用网络，随后核对准确金额付款。支持的设备和网络可连接钱包自动填入地址与金额，核对后确认；手动转账也保留。资金直接进入商户配置的收款钱包。
+插件 **v1.0.0** 将 WooCommerce 接入 BoltUtil 收银台，并统一账单付款页、经典结账与 Checkout Blocks 的卡片、字体、按钮和图标。顾客先选币种，再选可用网络，随后核对准确金额付款。支持的设备和网络可连接钱包自动填入地址与金额，核对后确认；手动转账也保留。资金直接进入商户配置的收款钱包。
 
 支持 TRON、Ethereum、BNB Smart Chain、Polygon、Solana、Base：USDT 六种网络，USDC 五种网络，共十一种组合。TRON 仅支持 USDT；Base USDT 为桥接版本，BNB USDC 为 Binance-Peg 版本。只有服务、商户钱包和插件设置均启用的组合才会显示。
 
 ## 安装与配置
 
-下载 v0.6.3 的安装 ZIP，通过 WordPress 插件上传入口安装。商店货币设为 USD；在同一 BoltUtil 商户账号创建 LIVE API Key、配置收款钱包和有效 Webhook，再填入插件设置并保存。升级保留已有订单与密钥；USDC 需要商户自行启用。
+下载 v1.0.0 的安装 ZIP，通过 WordPress 插件上传入口安装。商店货币设为 USD；在同一 BoltUtil 商户账号创建 LIVE API Key、配置收款钱包和有效 Webhook，再填入插件设置并保存。升级保留已有订单与密钥；USDC 需要商户自行启用。
 
 **WordPress 7.0+ · PHP 7.4+ · WooCommerce 11.1+ · HTTPS · USD**
 

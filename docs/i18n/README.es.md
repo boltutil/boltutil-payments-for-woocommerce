@@ -8,17 +8,17 @@
 
 Explorar la tienda es gratis. Los pagos usan fondos reales.
 
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_pricing)
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v1.0.0) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=es_pricing)
 
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
-El plugin **v0.6.3** conecta WooCommerce con BoltUtil Hosted Checkout. El cliente elige una moneda y una red, y paga el importe exacto mostrado. En dispositivos y redes compatibles, una cartera conectada completa la dirección y el importe para revisarlos y confirmar. También se puede hacer una transferencia manual. Los fondos llegan a la cartera configurada por el comerciante.
+El plugin **v1.0.0** conecta WooCommerce con BoltUtil Hosted Checkout. El cliente elige una moneda y una red, y paga el importe exacto mostrado. En dispositivos y redes compatibles, una cartera conectada completa la dirección y el importe para revisarlos y confirmar. También se puede hacer una transferencia manual. Los fondos llegan a la cartera configurada por el comerciante.
 
 Seis redes: TRON, Ethereum, BNB Smart Chain, Polygon, Solana y Base. USDT está disponible en seis y USDC en cinco: once combinaciones. TRON solo admite USDT; el USDT de Base es Bridged USDT y el USDC de BNB es Binance-Peg USDC. Solo aparecen las rutas habilitadas por el servicio, la cartera del comerciante y el plugin.
 
 ## Instalación y configuración
 
-Descarga el ZIP instalable de v0.6.3 y súbelo desde Plugins de WordPress. Configura la moneda de la tienda en USD. En la misma cuenta de comerciante de BoltUtil, crea una clave API LIVE, configura las carteras receptoras y un Webhook activo; guarda las credenciales y las redes en el plugin. La actualización conserva pedidos y credenciales; USDC debe habilitarse expresamente.
+Descarga el ZIP instalable de v1.0.0 y súbelo desde Plugins de WordPress. Configura la moneda de la tienda en USD. En la misma cuenta de comerciante de BoltUtil, crea una clave API LIVE, configura las carteras receptoras y un Webhook activo; guarda las credenciales y las redes en el plugin. La actualización conserva pedidos y credenciales; USDC debe habilitarse expresamente.
 
 **WordPress 7.0+ · PHP 7.4+ · WooCommerce 11.1+ · HTTPS · USD**
 

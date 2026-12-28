@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: BoltUtil Payments for WooCommerce
+ * Plugin Name: BoltUtil USDT & USDC Payments for WooCommerce
  * Plugin URI: https://boltutil.com/woocommerce
- * Description: Accept USDT and USDC through BoltUtil hosted checkout on supported networks.
- * Version: 0.6.3
+ * Description: Accept USDT and USDC in WooCommerce. Non-custodial crypto payment gateway; six networks, direct wallet payments and automatic order updates.
+ * Version: 1.0.0
  * Requires at least: 7.0
  * Requires Plugins: woocommerce
  * Requires PHP: 7.4
@@ -19,7 +19,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BOLTUTIL_WC_VERSION', '0.6.3' );
+define( 'BOLTUTIL_WC_VERSION', '1.0.0' );
 define( 'BOLTUTIL_WC_FILE', __FILE__ );
 define( 'BOLTUTIL_WC_PATH', plugin_dir_path( __FILE__ ) );
 

@@ -8,17 +8,17 @@
 
 A navegação é gratuita. Os pagamentos usam fundos reais.
 
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=pt-BR_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=pt-BR_pricing)
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v1.0.0) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=pt-BR_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=pt-BR_pricing)
 
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
-O plugin **v0.6.3** conecta o WooCommerce ao BoltUtil Hosted Checkout. O cliente escolhe a moeda e a rede e paga o valor exato exibido. Em dispositivos e redes compatíveis, a carteira conectada preenche o endereço e o valor para revisão e confirmação. A transferência manual também está disponível. Os fundos chegam à carteira configurada pelo lojista.
+O plugin **v1.0.0** conecta o WooCommerce ao BoltUtil Hosted Checkout. O cliente escolhe a moeda e a rede e paga o valor exato exibido. Em dispositivos e redes compatíveis, a carteira conectada preenche o endereço e o valor para revisão e confirmação. A transferência manual também está disponível. Os fundos chegam à carteira configurada pelo lojista.
 
 São seis redes: TRON, Ethereum, BNB Smart Chain, Polygon, Solana e Base. USDT em seis e USDC em cinco, totalizando onze combinações. TRON aceita apenas USDT; na Base o USDT é Bridged USDT e na BNB o USDC é Binance-Peg USDC. A disponibilidade depende do serviço, das carteiras do lojista e das opções do plugin.
 
 ## Instalação e configuração
 
-Baixe o ZIP instalável da v0.6.3 e envie-o pela página de plugins do WordPress. Defina a moeda da loja como USD. Na mesma conta de lojista BoltUtil, crie uma chave API LIVE, configure as carteiras e um Webhook ativo; salve as credenciais e as redes no plugin. A atualização preserva pedidos e credenciais; o USDC precisa ser habilitado.
+Baixe o ZIP instalável da v1.0.0 e envie-o pela página de plugins do WordPress. Defina a moeda da loja como USD. Na mesma conta de lojista BoltUtil, crie uma chave API LIVE, configure as carteiras e um Webhook ativo; salve as credenciais e as redes no plugin. A atualização preserva pedidos e credenciais; o USDC precisa ser habilitado.
 
 **WordPress 7.0+ · PHP 7.4+ · WooCommerce 11.1+ · HTTPS · USD**
 

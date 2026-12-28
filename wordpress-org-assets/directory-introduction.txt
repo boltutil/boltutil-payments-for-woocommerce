@@ -1,15 +1,30 @@
-BoltUtil is a USDT and USDC payment gateway for WooCommerce, connecting your WordPress store to the BoltUtil stablecoin payment service. Customers select a token and network, place an order, and continue to BoltUtil Hosted Checkout. They can use wallet payment or manual transfer. BoltUtil displays the receiving address and exact payable amount, monitors the network, and reports the confirmed result to WooCommerce. The plugin does not receive cryptocurrency or store wallet private keys or recovery phrases.
+Accept cryptocurrency payments in WooCommerce without handing over control of your funds. **BoltUtil is a non-custodial USDT (Tether) and USDC (USD Coin) payment gateway for WooCommerce.** Receive stablecoins directly in your own wallet, offer a dedicated hosted checkout, and automatically update WooCommerce orders after verified blockchain payments.
 
-**Stablecoin payments for WooCommerce**
+**Why merchants choose BoltUtil**
 
-* Use a unified BoltUtil card with a USDT/USDC switch in invoice payments, Classic Checkout and Checkout Blocks.
-* Accept USDT (Tether) and USDC payments on eligible merchant-enabled routes.
-* Offer connected-wallet checkout with the address and exact amount filled in, or manual transfer with a QR code and receiving address.
-* Support six networks: TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20), Polygon PoS, Solana and Base. USDT has six routes and USDC five; available options depend on the merchant and service configuration.
-* Receive payments directly in your configured wallet. The plugin does not hold customer funds or wallet private keys.
-* Update WooCommerce orders after verified payment status and signed Webhooks; support merchant-scoped status rechecks.
-* Integrate with Classic Checkout, Cart and Checkout Blocks, and WooCommerce High-Performance Order Storage (HPOS).
+* **Direct-to-wallet payments:** Customers pay your configured receiving wallet. BoltUtil does not hold your funds or require your wallet private key or recovery phrase.
+* **USDT and USDC on six blockchains:** Accept TRON (TRC20), Ethereum (ERC20), BNB Smart Chain (BEP20), Polygon PoS, Solana and Base, with eleven supported token/network combinations. Select individual routes in your WooCommerce settings.
+* **Two payment methods, one checkout:** Connect a supported wallet to fill in the exact recipient and payment amount, or pay by QR code and manual transfer. The customer still reviews and authorizes the transaction.
+* **Automatic order confirmation:** Signed webhooks and independent payment-status verification update the WooCommerce order only after a confirmed blockchain payment. Built-in payment records, manual recheck and scheduled reconciliation help merchants investigate exceptions.
+* **Compatible WooCommerce checkout:** Supports Classic Checkout, Checkout Blocks, the order payment page and High-Performance Order Storage (HPOS).
+* **Flexible costs:** The plugin is free and open source. BoltUtil includes a daily free order allowance and currently charges no platform fee for manual transfers. Connected-wallet service fees and blockchain costs may apply; check the current pricing before enabling payments.
 
-[Try the WooCommerce demo store](https://shop-test.boltutil.com/) | [Setup guide](https://boltutil.com/woocommerce) | [BoltUtil website](https://boltutil.com/) | [Current plans](https://boltutil.com/pricing)
+**How crypto checkout works**
 
-The demo store has test-only digital sample products and uses real funds for submitted payments. Its interactive checkout preview is illustrative and cannot be used to transfer funds.
+1. The customer chooses a USDT or USDC payment route you have enabled in your store.
+2. BoltUtil creates a hosted checkout with the exact amount, network and receiving wallet. The customer connects a supported wallet or pays by manual transfer.
+3. BoltUtil monitors the blockchain, verifies the transfer and sends a signed payment notification. WooCommerce verifies the status and records the payment. If confirmation is pending, the customer should wait rather than pay again.
+
+**Get started with stablecoin payments**
+
+1. Create a BoltUtil merchant account and configure an active receiving wallet for each network you want to accept.
+2. Install this free WooCommerce plugin, enter your LIVE API key and webhook secret, and enable the desired USDT and USDC routes.
+3. Configure the webhook URL shown in the plugin, save the settings, then complete a small end-to-end test before accepting customer payments.
+
+The integration requires a WooCommerce store priced in USD. Check the supported WordPress, PHP and WooCommerce versions before installation. You do not need to deploy a smart contract or run a blockchain node for the integration.
+
+[Step-by-step WooCommerce setup guide](https://boltutil.com/woocommerce) | [Plans and fees](https://boltutil.com/pricing) | [Explore the demo store](https://shop-test.boltutil.com/)
+
+The screenshots use simulated orders. The demo store sells sample products; submitting a payment there transfers real funds. Use the interactive preview to explore checkout without sending money.
+
+**Supported tokens and networks**

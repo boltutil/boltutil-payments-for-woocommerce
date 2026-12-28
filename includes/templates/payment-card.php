@@ -4,10 +4,12 @@ defined( 'ABSPATH' ) || exit;
 ?>
 <div class="boltutil-payment-panel boltutil-classic-panel boltutil-checkout-standard">
     <section class="checkout-card">
-        <header class="checkout-header">
+        <header class="checkout-header<?php echo empty( $context['invoice'] ) ? ' checkout-header--brand-only' : ''; ?>">
             <div class="brand" aria-label="BoltUtil"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 10V3L4 14h7v7l9-11h-7z" /></svg></span><span>BoltUtil</span></div>
-            <p class="checkout-promo"><?php echo esc_html( $copy['intro'] ); ?></p>
-            <h2 class="checkout-title"><?php echo esc_html( ! empty( $context['invoice'] ) ? $copy['title'] : $gateway->checkout_title() ); ?></h2>
+            <?php if ( ! empty( $context['invoice'] ) ) : ?>
+                <p class="checkout-promo"><?php echo esc_html( $copy['intro'] ); ?></p>
+                <h2 class="checkout-title"><?php echo esc_html( $copy['title'] ); ?></h2>
+            <?php endif; ?>
         </header>
         <div class="checkout-body">
             <?php if ( '' !== $context['amount'] ) : ?>

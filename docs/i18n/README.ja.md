@@ -8,17 +8,17 @@
 
 閲覧は無料です。決済には実際の資金が使われます。
 
-[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v0.6.3) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_pricing)
+[Install from WordPress.org](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/) · [GitHub ZIP](https://github.com/boltutil/boltutil-payments-for-woocommerce/releases/tag/v1.0.0) · [Integration guide](https://boltutil.com/woocommerce?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_woocommerce) · [Pricing](https://boltutil.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=woocommerce_plugin&utm_content=ja_pricing)
 
 ![BoltUtil USDT / USDC](../../wordpress-org-assets/banner-1544x500.png)
 
-プラグイン **v0.6.3** は WooCommerce と BoltUtil Hosted Checkout を連携します。購入者は通貨とネットワークを選び、表示された正確な金額を支払います。対応する端末・ネットワークでは、接続したウォレットに送金先と金額が入力され、内容を確認して承認できます。手動送金も利用できます。資金は加盟店の受取ウォレットに直接届きます。
+プラグイン **v1.0.0** は WooCommerce と BoltUtil Hosted Checkout を連携します。購入者は通貨とネットワークを選び、表示された正確な金額を支払います。対応する端末・ネットワークでは、接続したウォレットに送金先と金額が入力され、内容を確認して承認できます。手動送金も利用できます。資金は加盟店の受取ウォレットに直接届きます。
 
 TRON、Ethereum、BNB Smart Chain、Polygon、Solana、Base の6ネットワークに対応。USDT は6、USDC は5ネットワークで、計11通りです。TRON は USDT のみ。Base の USDT は Bridged USDT、BNB の USDC は Binance-Peg USDC です。サービス・加盟店ウォレット・プラグイン設定で有効な組み合わせだけが表示されます。
 
 ## インストールと設定
 
-v0.6.3 のインストール用 ZIP を WordPress のプラグインアップロード画面から導入します。店舗通貨を USD に設定し、同じ BoltUtil 加盟店アカウントで LIVE API Key、受取ウォレット、有効な Webhook を設定して保存します。更新時に既存の注文と認証情報は保持されます。USDC は別途有効化してください。
+v1.0.0 のインストール用 ZIP を WordPress のプラグインアップロード画面から導入します。店舗通貨を USD に設定し、同じ BoltUtil 加盟店アカウントで LIVE API Key、受取ウォレット、有効な Webhook を設定して保存します。更新時に既存の注文と認証情報は保持されます。USDC は別途有効化してください。
 
 **WordPress 7.0+ · PHP 7.4+ · WooCommerce 11.1+ · HTTPS · USD**
 

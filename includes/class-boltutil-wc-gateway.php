@@ -41,15 +41,14 @@ class BoltUtil_WC_Gateway extends WC_Payment_Gateway {
         $this->form_fields = array(
             'setup_guide' => array( 'type' => 'boltutil_setup_guide' ),
             'settings_heading' => array( 'type' => 'boltutil_settings_heading' ),
-            'enabled' => array( 'title' => $this->guide_text( '启用', __( 'Enable', 'boltutil-payments-for-woocommerce' ) ), 'type' => 'checkbox', 'label' => $this->guide_text( '启用 BoltUtil Payments', __( 'Enable BoltUtil Payments', 'boltutil-payments-for-woocommerce' ) ), 'default' => 'no' ),
+            'enabled' => array( 'title' => $this->guide_text( '启用', __( 'Enable', 'boltutil-payments-for-woocommerce' ) ), 'type' => 'checkbox', 'custom_attributes' => array( 'role' => 'switch' ), 'label' => $this->guide_text( '启用 BoltUtil Payments', __( 'Enable BoltUtil Payments', 'boltutil-payments-for-woocommerce' ) ), 'default' => 'no' ),
             'title' => array( 'title' => $this->guide_text( '结账显示名称', __( 'Checkout title', 'boltutil-payments-for-woocommerce' ) ), 'type' => 'text', 'default' => 'Pay with BoltUtil', 'description' => $this->guide_text( '此名称由商户自定义，将显示在结账页。', __( 'Merchant-defined label shown at checkout.', 'boltutil-payments-for-woocommerce' ) ) ),
             'description' => array( 'title' => $this->guide_text( '结账说明', __( 'Checkout description', 'boltutil-payments-for-woocommerce' ) ), 'type' => 'textarea', 'default' => $this->guide_text( '选择币种和网络后，前往 BoltUtil 收银台付款。', __( 'Choose a stablecoin and network, then pay at BoltUtil Checkout.', 'boltutil-payments-for-woocommerce' ) ) ),
             'live_api_key' => $this->secret_field( $this->guide_text( 'BoltUtil API Key（bt_live_）', __( 'BoltUtil API key (bt_live_)', 'boltutil-payments-for-woocommerce' ) ),
                 $this->guide_text( '填写 BoltUtil 商户后台生成的 LIVE API Key。', __( 'Use the existing LIVE API key from your BoltUtil merchant dashboard.', 'boltutil-payments-for-woocommerce' ) ) ),
             'live_webhook_secret' => $this->secret_field( $this->guide_text( 'BoltUtil Webhook 密钥（whsec_）', __( 'BoltUtil Webhook secret (whsec_)', 'boltutil-payments-for-woocommerce' ) ),
                 $this->guide_text( '填写同一商户已启用 Webhook 的密钥。它用于签名 API 请求及验证支付回调。', __( 'Use the secret for this merchant\'s active Webhook. It signs API requests and verifies payment callbacks.', 'boltutil-payments-for-woocommerce' ) ) ),
-            'tokens' => array( 'title' => __( 'Accepted stablecoins', 'boltutil-payments-for-woocommerce' ), 'type' => 'multiselect', 'class' => 'wc-enhanced-select', 'options' => array( 'USDT' => 'USDT', 'USDC' => 'USDC' ), 'default' => array( 'USDT' ), 'description' => __( 'Only active network and asset combinations returned by BoltUtil are offered at checkout.', 'boltutil-payments-for-woocommerce' ) ),
-            'networks' => array( 'title' => $this->guide_text( '允许的支付网络', __( 'Allowed payment networks', 'boltutil-payments-for-woocommerce' ) ), 'type' => 'multiselect', 'class' => 'wc-enhanced-select', 'options' => self::NETWORKS, 'default' => array_keys( self::NETWORKS ), 'description' => $this->guide_text( '结账时还会检查 BoltUtil 中是否有已启用的钱包。', __( 'Live checkout also checks active BoltUtil settlement wallets.', 'boltutil-payments-for-woocommerce' ) ) ),
+            'routes' => array( 'title' => __( 'Accepted stablecoins', 'boltutil-payments-for-woocommerce' ), 'type' => 'boltutil_routes', 'default' => array_map( static function ( $network ) { return 'USDT:' . $network; }, array_keys( self::NETWORKS ) ), 'description' => __( 'Only active network and asset combinations returned by BoltUtil are offered at checkout.', 'boltutil-payments-for-woocommerce' ) ),
             'usage_guide' => array( 'type' => 'boltutil_usage_guide' ),
         );
     }
@@ -218,6 +217,70 @@ class BoltUtil_WC_Gateway extends WC_Payment_Gateway {
             '</p></td></tr>';
     }
 
+    /** Canonical route catalog; TRON accepts only USDT. */
+    public static function route_catalog() {
+        $routes = array();
+        foreach ( array( 'USDT', 'USDC' ) as $token ) {
+            foreach ( self::NETWORKS as $network => $label ) {
+                if ( 'USDC' === $token && 'TRC20' === $network ) { continue; }
+                $routes[ $token . ':' . $network ] = array( 'token' => $token, 'network' => $network, 'label' => $label );
+            }
+        }
+        return $routes;
+    }
+
+    /** Preserve existing token/network selections until a merchant explicitly saves the grouped form. */
+    public function configured_routes() {
+        $catalog = self::route_catalog();
+        if ( array_key_exists( 'routes', $this->settings ) ) {
+            $selected = is_array( $this->settings['routes'] ) ? $this->settings['routes'] : array();
+            return array_values( array_filter( array_keys( $catalog ), static function ( $id ) use ( $selected ) {
+                return in_array( $id, $selected, true );
+            } ) );
+        }
+        $tokens = (array) ( $this->settings['tokens'] ?? array( 'USDT' ) );
+        $networks = (array) ( $this->settings['networks'] ?? array_keys( self::NETWORKS ) );
+        return array_keys( array_filter( $catalog, static function ( $route ) use ( $tokens, $networks ) {
+            return in_array( $route['token'], $tokens, true ) && in_array( $route['network'], $networks, true );
+        } ) );
+    }
+
+    public function generate_boltutil_routes_html( $key, $data ) {
+        $field_key = $this->get_field_key( $key );
+        $selected = $this->configured_routes();
+        $html = '<tr><th scope="row" id="' . esc_attr( $field_key ) . '_title">' . esc_html( $data['title'] ) . '</th><td>' .
+            '<input type="hidden" name="' . esc_attr( $field_key ) . '_present" value="1" />' .
+            '<div class="boltutil-route-groups" aria-labelledby="' . esc_attr( $field_key ) . '_title">';
+        foreach ( array( 'USDT' => 'Tether', 'USDC' => 'USD Coin' ) as $token => $title ) {
+            $html .= '<fieldset class="boltutil-route-group"><legend><img src="' . esc_url( self::token_icon_url( $token ) ) . '" alt="" width="25" height="25" /> <strong>' . esc_html( $token ) . '</strong> <span>' . esc_html( $title ) . '</span></legend><div class="boltutil-route-grid">';
+            foreach ( self::route_catalog() as $id => $route ) {
+                if ( $route['token'] !== $token ) { continue; }
+                $input_id = $field_key . '_' . strtolower( str_replace( ':', '_', $id ) );
+                $representation = self::token_label( $token, $route['network'] );
+                $html .= '<label class="boltutil-route-choice" for="' . esc_attr( $input_id ) . '"><span class="boltutil-route-symbol"><img src="' . esc_url( self::network_icon_url( $route['network'] ) ) . '" alt="" width="24" height="24" /></span>' .
+                    '<span class="boltutil-route-label">' . esc_html( $route['label'] ) .
+                    ( $representation !== $token ? '<small>' . esc_html( $representation ) . '</small>' : '' ) . '</span>' .
+                    '<input type="checkbox" role="switch" aria-label="' . esc_attr( $token . ' · ' . $route['label'] ) . '" class="boltutil-switch" id="' . esc_attr( $input_id ) . '" name="' . esc_attr( $field_key ) . '[]" value="' . esc_attr( $id ) . '"' . checked( in_array( $id, $selected, true ), true, false ) . ' /></label>';
+            }
+            $html .= '</div></fieldset>';
+        }
+        return $html . '</div><p class="description">' . esc_html( $data['description'] ) . '</p><p class="description">' . esc_html( $this->guide_text( '结账时还会检查 BoltUtil 中是否有已启用的钱包。', __( 'Live checkout also checks active BoltUtil settlement wallets.', 'boltutil-payments-for-woocommerce' ) ) ) . '</p></td></tr>';
+    }
+
+    public function validate_boltutil_routes_field( $key, $value ) {
+        // The WooCommerce settings API checks the nonce and current capability before saving.
+        // A missing group is not a request to clear it (e.g. a partial settings submission).
+        $field_key = $this->get_field_key( $key );
+        $post_data = $this->get_post_data();
+        if ( ! isset( $post_data[ $field_key . '_present' ] ) || '1' !== $post_data[ $field_key . '_present' ] ) {
+            return $this->configured_routes();
+        }
+        $raw = isset( $post_data[ $field_key ] ) && is_array( $post_data[ $field_key ] ) ? wp_unslash( $post_data[ $field_key ] ) : array();
+        return array_values( array_filter( array_keys( self::route_catalog() ), static function ( $id ) use ( $raw ) {
+            return in_array( $id, $raw, true );
+        } ) );
+    }
+
     private function secret_field( $title, $description ) {
         return array( 'title' => $title, 'type' => 'boltutil_secret', 'description' => $description );
     }
@@ -262,8 +325,8 @@ class BoltUtil_WC_Gateway extends WC_Payment_Gateway {
 
     /** Intersect server capabilities with merchant settings. Never invent coin/network combinations. */
     public function available_routes() {
-        $allowed = (array) $this->get_option( 'networks', array_keys( self::NETWORKS ) );
-        $tokens = (array) $this->get_option( 'tokens', array( 'USDT' ) );
+        $allowed = array_flip( $this->configured_routes() );
+        if ( ! $allowed ) { return array(); }
         try {
             $api = new BoltUtil_WC_API( $this->settings );
             $key = 'boltutil_routes_' . md5( wp_json_encode( array( $this->settings['live_api_key'] ?? '', $this->settings['live_webhook_secret'] ?? '' ) ) );
@@ -278,9 +341,7 @@ class BoltUtil_WC_Gateway extends WC_Payment_Gateway {
             $catalog_order = array_flip( array_keys( self::NETWORKS ) );
             foreach ( $active['routes'] ?? array() as $route ) {
                 $token = $route['token'] ?? ''; $network = $route['network'] ?? '';
-                if ( ! ( 'USDC' === $token && 'TRC20' === $network ) &&
-                    in_array( $token, array( 'USDT', 'USDC' ), true ) && in_array( $token, $tokens, true ) &&
-                    isset( self::NETWORKS[ $network ] ) && in_array( $network, $allowed, true ) ) {
+                if ( is_string( $token ) && is_string( $network ) && isset( $allowed[ $token . ':' . $network ] ) ) {
                     $network_id = filter_var( $route['networkId'] ?? null, FILTER_VALIDATE_INT, array( 'options' => array( 'min_range' => 1 ) ) );
                     $routes[ $token . ':' . $network ] = array(
                         'token' => $token,

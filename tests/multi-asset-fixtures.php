@@ -2,9 +2,13 @@
 /** Exercise the actual gateway, including historic metadata defaults and server route filtering. */
 define('ABSPATH', __DIR__);
 define('MINUTE_IN_SECONDS', 60);
+define('BOLTUTIL_WC_VERSION','1.0.0');
+define('BOLTUTIL_WC_FILE',__DIR__.'/../boltutil-woocommerce.php');
 class WC_Payment_Gateway {
     public $settings = array();
     public function get_option($name, $default) { return $this->settings[$name] ?? $default; }
+    public function get_post_data() { return $_POST; }
+    public function get_field_key($name) { return 'woocommerce_boltutil_usdt_'.$name; }
     public function get_return_url($order) { return 'https://store.example/thanks'; }
 }
 class BoltUtil_WC_API {
@@ -18,6 +22,12 @@ class BoltUtil_WC_API {
     public function get_payment($id) { $GLOBALS['reads'][]=$id;return $GLOBALS['payment']; }
     public function find_payment($external) { $GLOBALS['finds'][]=$external;return $GLOBALS['payment']; }
 }
+function esc_attr($v) { return htmlspecialchars($v,ENT_QUOTES,'UTF-8'); }
+function esc_html($v) { return esc_attr($v); }
+function esc_url($v) { return esc_attr($v); }
+function plugins_url($path,$file) { return 'https://example.invalid/plugin/'.$path; }
+function add_query_arg($name,$value,$url) { return $url.'?'.$name.'='.$value; }
+function checked($v,$expect,$echo=true) { return $v===$expect?' checked="checked"':''; }
 function get_transient($key) { return false; }
 function set_transient($key, $value, $seconds) {}
 function wp_json_encode($value) { return json_encode($value); }
@@ -119,6 +129,31 @@ $GLOBALS['capabilities']=array('routes'=>array(
 ));
 check(array_keys($gateway->available_routes())===array('USDT:TRC20','USDT:ERC20','USDT:BEP20','USDT:BASE'),'Older servers use the original website catalog order');
 $GLOBALS['capabilities']=$complete_capabilities;
+
+// Merchant settings: upgrade preserves the previous Cartesian intersection; explicit
+// independent choices can only narrow the supported, active route list.
+$gateway->settings=array('tokens'=>array('USDT','USDC'),'networks'=>array('TRC20','ERC20'));
+check($gateway->configured_routes()===array('USDT:TRC20','USDT:ERC20','USDC:ERC20'),'Migration preserves the original effective routes');
+$gateway->settings=array('routes'=>array('USDT:TRC20','USDC:SOLANA','USDC:TRC20','USDT:TRC20',array('bad'),'BOGUS:BASE'),'tokens'=>array('USDT','USDC'),'networks'=>array_keys(BoltUtil_WC_Gateway::NETWORKS));
+check($gateway->configured_routes()===array('USDT:TRC20','USDC:SOLANA'),'Independent route settings ignore invalid and duplicate values');
+check(array_keys($gateway->available_routes())===array('USDT:TRC20','USDC:SOLANA'),'No accidental cross-product routes');
+$_POST=array('boltutil_route'=>'USDT:SOLANA');check(null===$select->invoke($gateway),'Disabled cross-product route rejected server-side');
+$_POST=array('woocommerce_boltutil_usdt_routes_present'=>'1','woocommerce_boltutil_usdt_routes'=>array('USDT:BASE','USDC:ERC20','USDC:TRC20','USDT:BASE',array('malformed')));
+check($gateway->validate_boltutil_routes_field('routes',null)===array('USDT:BASE','USDC:ERC20'),'Grouped form validates exact combinations and rejects forged routes');
+$_POST=array('woocommerce_boltutil_usdt_routes_present'=>'1');
+check($gateway->validate_boltutil_routes_field('routes',null)===array(),'All switches can be disabled intentionally');
+$_POST=array();check($gateway->validate_boltutil_routes_field('routes',null)===array('USDT:TRC20','USDC:SOLANA'),'Partial settings save preserves current route choices');
+$gateway->settings=array('routes'=>array(),'tokens'=>array('USDT'),'networks'=>array('TRC20'));
+check($gateway->available_routes()===array(),'Explicitly disabled all routes never reopens legacy routes');
+$gateway->settings=array('routes'=>array('USDC:SOLANA'));
+$GLOBALS['capabilities']=array('routes'=>array(array('token'=>'USDT','network'=>'SOLANA')));
+check($gateway->available_routes()===array(),'Route configuration still requires active matching merchant wallet');
+$GLOBALS['capabilities']=$complete_capabilities;
+$gateway->settings=array('routes'=>array('USDT:TRC20','USDC:ERC20'));
+$html=$gateway->generate_boltutil_routes_html('routes',array('title'=>'Accepted stablecoins','description'=>'Choose routes'));
+check(11===substr_count($html,'role="switch"') && 2===substr_count($html,' checked="checked"') && false===strpos($html,'value="USDC:TRC20"'),'Rendered admin group contains 11 valid switches and exact saved selections');
+check(false!==strpos($html,'<legend>') && false!==strpos($html,'Binance-Peg USDC') && false!==strpos($html,'Bridged USDT'),'Route groups use accessible headings and correct token representations');
+$gateway->settings=array('tokens'=>array('USDT','USDC'),'networks'=>array_keys(BoltUtil_WC_Gateway::NETWORKS));
 
 // Exercise the actual create/redirect path for every route. Network calls are intercepted.
 $GLOBALS['creates']=array();$GLOBALS['reads']=array();$GLOBALS['finds']=array();

@@ -572,3 +572,73 @@
         flex-direction: column;
     }
 }
+
+/* Native, keyboard-operable switches are styled only on the BoltUtil settings page. */
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch {
+    -webkit-appearance: none;
+    appearance: none;
+    position: relative;
+    display: inline-flex;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 25px;
+    min-width: 42px;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    border: 1px solid #52525b !important;
+    border-radius: 999px;
+    background: #414149;
+    box-shadow: none;
+    cursor: pointer;
+    transition: background-color .18s ease, border-color .18s ease;
+}
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled {
+    margin-inline-end: 9px;
+}
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled::before,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch::before { content: none !important; }
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled::after,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch::after {
+    content: "";
+    position: absolute;
+    inset-block-start: 3px;
+    inset-inline-start: 3px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px #0005;
+    transition: inset-inline-start .18s ease;
+}
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled:checked,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch:checked {
+    background: #16a34a;
+    border-color: #16a34a !important;
+}
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled:checked::after,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch:checked::after { inset-inline-start: 20px; }
+.woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled:focus-visible,
+.woocommerce_page_wc-settings table.form-table input.boltutil-switch:focus-visible { outline: 2px solid #8ca4ff; outline-offset: 3px; }
+.boltutil-route-groups { width: min(680px, 100%); display: grid; gap: 14px; }
+.boltutil-route-group { min-width: 0; border: 1px solid #36363e; border-radius: 13px; background: #17171b; padding: 13px; margin: 0; }
+.boltutil-route-group legend { display: flex; align-items: center; gap: 8px; padding: 0 6px; color: #f7f7f8; font-weight: 700; }
+.boltutil-route-group legend img, .boltutil-route-symbol img { display: block; object-fit: contain; border-radius: 50%; flex: none; }
+.boltutil-route-group legend span { color: #aeb4bf; font-size: 12px; font-weight: 500; }
+.boltutil-route-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.woocommerce_page_wc-settings table.form-table label.boltutil-route-choice {
+    display: flex; align-items: center; gap: 9px; min-height: 56px; min-width: 0; box-sizing: border-box;
+    margin: 0; padding: 9px; border: 1px solid #3a3a43; border-radius: 9px; background: #212126; cursor: pointer;
+}
+.boltutil-route-choice:hover { border-color: #666970; }
+.boltutil-route-label { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: 12px; line-height: 1.35; font-weight: 600; }
+.boltutil-route-label small { display: block; color: #aeb4bf; font-size: 10px; font-weight: 400; margin-top: 2px; }
+.boltutil-route-symbol { flex: 0 0 24px; }
+@media (max-width: 700px) { .boltutil-route-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) {
+    .woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled,
+    .woocommerce_page_wc-settings table.form-table input.boltutil-switch,
+    .woocommerce_page_wc-settings table.form-table input#woocommerce_boltutil_usdt_enabled::after,
+    .woocommerce_page_wc-settings table.form-table input.boltutil-switch::after { transition: none; }
+}
